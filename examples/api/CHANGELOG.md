@@ -1,5 +1,12 @@
 # Changelog
 
+## \[2.0.37]
+
+### Dependencies
+
+- Upgraded to `updater-js@2.10.0`
+- Upgraded to `barcode-scanner-js@2.4.4`
+
 ## \[2.0.36]
 
 ### Dependencies

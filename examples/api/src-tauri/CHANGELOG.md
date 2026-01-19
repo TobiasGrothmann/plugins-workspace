@@ -1,5 +1,12 @@
 # Changelog
 
+## \[2.0.41]
+
+### Dependencies
+
+- Upgraded to `updater@2.10.0`
+- Upgraded to `barcode-scanner@2.4.4`
+
 ## \[2.0.40]
 
 ### Dependencies
